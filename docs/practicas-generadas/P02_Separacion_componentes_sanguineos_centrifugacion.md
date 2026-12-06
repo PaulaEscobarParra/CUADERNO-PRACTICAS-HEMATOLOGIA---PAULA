@@ -123,10 +123,10 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 
 | Comprobación | Registro |
 |---|---|
-| Autorización de muestra real y código anónimo |Autorizada y código: E001026048678|
+| Autorización de muestra real y código anónimo |Muestra procedente del banco de sangre autorizada y código: E001026048678|
 | Procedimiento de centrifugación aplicado |https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1|
-| Evaluación de riesgos y bioseguridad | [Medidas definidas con manual OMS y requisitos del centro; o modalidad alternativa] |
-| Compatibilidad tubo–rotor–centrífuga | [Marca/referencia del tubo, modelo, rotor y adaptador] |
+| Evaluación de riesgos y bioseguridad | La muestra se considera infecciosa y utilizamos bata y guantes. Además se siguen las medidas de bioseguridad para evitar salpicaduras, aerosoles y posibles exposiciones accidentales |
+| Compatibilidad tubo–rotor–centrífuga | [Marca/referencia  del tubo, modelo, rotor y adaptador] |
 | RCF, tiempo, temperatura y freno aplicados | [Transcribe del PNT o del protocolo OMS si no existe; indica fuente] |
 | Protección, contención y gestión de residuos |Al usar material biológico infeccioso hay que llevar a cabo una gestión de residuos adecuada tanto de la muestra como del material fungible que ha entrado en contacto con la muestras. Se debe autoclavar antes de su desecho al cubo de color negro.|
 | Condición de los datos (real/simulada/documental) | Real |
