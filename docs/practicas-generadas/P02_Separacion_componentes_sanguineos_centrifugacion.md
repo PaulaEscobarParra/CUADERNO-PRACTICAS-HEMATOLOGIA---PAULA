@@ -126,26 +126,27 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 | Autorización de muestra real y código anónimo |Muestra procedente del banco de sangre autorizada y código: E001026048678|
 | Procedimiento de centrifugación aplicado |https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1|
 | Evaluación de riesgos y bioseguridad | La muestra se considera infecciosa y utilizamos bata y guantes. Además se siguen las medidas de bioseguridad para evitar salpicaduras, aerosoles y posibles exposiciones accidentales |
-| Compatibilidad tubo–rotor–centrífuga | [Marca/referencia  del tubo, modelo, rotor y adaptador] |
-| RCF, tiempo, temperatura y freno aplicados | [Transcribe del PNT o del protocolo OMS si no existe; indica fuente] |
-| Protección, contención y gestión de residuos |Al usar material biológico infeccioso hay que llevar a cabo una gestión de residuos adecuada tanto de la muestra como del material fungible que ha entrado en contacto con la muestras. Se debe autoclavar antes de su desecho al cubo de color negro.|
-| Condición de los datos (real/simulada/documental) | Real |
+| Compatibilidad tubo–rotor–centrífuga | Se usa un tubo de sangre con EDTA DE 9mm y 16 X 100 mm. Centríguga laboratorio de microbiología. |
+| RCF, tiempo, temperatura y freno aplicados | 2000rpm durante 15 minutos. |
+| Protección, contención y gestión de residuos |Utilizamos bata y guantes como EPI. La muestra y los recipientes que han estado en contacto con ella los hemos desechado como residuos biológico según el protocolo del centro. Además se tiene que autoclavar antes de desacharlo al contenedor de color negro.|
+| Condición de los datos (real/simulada/documental) | Real autorizada |
 
 ### 8.2 Hipótesis u observación inicial
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
 
 Tras llevar a cabo la centrifugación, esperamos observar tres zonas: la primera zona en la parte superior, se encontrará el plasma sanguíneo con un color ambarino compuesto principalmente de agua y unos pocos solutos, en el medio habrá una capa blanquecina que será la capa leucocitaria y por último, el sedimento estará formado de eritrocitos compactados.
+Una vez hayamos diferenciado estas zonas, separaremos el plasma sanguíneo.
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Comprobación de calidad
 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
-| Autorización, código anónimo y procedencia docente | [Completa] | [Sí / No / Parcial] | [Completa sin datos identificativos] |
-| Integridad del tubo y compatibilidad con rotor/adaptador | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Parámetros transcritos del PNT o protocolo OMS y equilibrado | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Transferencia, residuos y descontaminación según procedimiento y evaluación | [Completa] | [Sí / No / Parcial] | [Completa] |
+| Autorización, código anónimo y procedencia docente | Hemos usado una muestra de sangre procedente del Banco de sangre de Mérida identificada con un código. | Sí  | El material usado es destinado a aprender y no se utilizaron datos personales del donante. |
+| Integridad del tubo y compatibilidad con rotor/adaptador | Se utilizó un tubo de extracción con EDTA de 9 ml y es compatible con el rotor | Parcial | Conocemos el tubo empleado pero no tenemos la referencia del rotor. |
+| Parámetros transcritos del PNT o protocolo OMS y equilibrado | Utilizamos como referencia el protocolo de centrifugación de la OMS | Sí | La referencia técnica está identificada y el equilibrio comprobado. |
+| Transferencia, residuos y descontaminación según procedimiento y evaluación | Se separó el plasma y lo transferimos a otro tubo. Se comprobó la gestión de los residuos biológicos| Sí | La transferencia se hizo de manera correcta, al igual que la eliminación de residuos y descontaminación. |
 
 ### 9.2 Registro de observaciones o cálculos
 
@@ -228,7 +229,7 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | - | - | - |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
