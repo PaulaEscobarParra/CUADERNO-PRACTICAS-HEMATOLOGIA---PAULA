@@ -152,11 +152,11 @@ Una vez hayamos diferenciado estas zonas, separaremos el plasma sanguíneo.
 
 | Observación, variable o cálculo | Dato/evidencia | Unidad o criterio | Modalidad/origen | Comentario |
 |---|---|---|---|---|
-| Código anónimo de muestra | Evidencia | [Sin datos del donante] | [Real autorizada] | [Completa] |
-| Tubo, centrífuga, rotor y adaptador | Evidencia | [Marca/modelo] | [Real / alternativa] | [Completa] |
-| RCF, tiempo, temperatura y freno | Dato | [× g / min / °C / ajuste] | [PNT local o protocolo OMS] | [Completa] |
-| Aspecto antes y después del giro |Evidencia| [Descripción visual] | [Real / imagen / simulación] | [Completa] |
-| Fases reconocidas y transferencia de plasma | Evidencia | [Posición / volumen si se mide] | [Real / demostración / documental] | [Completa] |
+| Código anónimo de muestra | Evidencia | E001026048678 | Real autorizada | Permite mantener la trazabilidad de  la muestra pero sin datos personales. |
+| Tubo, centrífuga, rotor y adaptador | Evidencia | Tubo de extracción con EDTA de 9 ml y 16x100 mm | Real | No hay datos sobre la centrífuga del laboratorio |
+| RCF, tiempo, temperatura y freno | Dato | 2000rpm durante 15 minutos a 23ºC aproximadamente | https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1 | Los valores corresponden al ciclo realizado |
+| Aspecto antes y después del giro |Evidencia| Antes de centrifugar había sangre homogénea y después se produjo la separación de los componentes| Real | La centrifugación permitió diferenciar la fracción líquida de la fracción celular. |
+| Fases reconocidas y transferencia de plasma | Evidencia | Se observa la fracción plasmática y se separa mediante una pipeta y la pasamos a un tubo de transferencia | Real | Se debe evitar coger la fracción eritrocitaria y leuco plaquetaria durante el trasvase |
 
 ### 9.3 Resultado principal
 
