@@ -278,4 +278,4 @@ Una de esas técnicas es obtener plasma para diferentes pruebas de coagulación 
 | Interpretación | [Apartado 12: Interpretación técnica](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Apartado 11:Incidencias, errores y medidas correctoras](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | El material que estuvo en contacto con sangre se depositó en los contenedores específicos para residuos biosanitarios, mientras que los objetos punzocortantes se eliminaron en el contenedor de punzocortantes. Los materiales que no presentaban contaminación biológica se eliminan como residuos asimilables a urbanos. |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
