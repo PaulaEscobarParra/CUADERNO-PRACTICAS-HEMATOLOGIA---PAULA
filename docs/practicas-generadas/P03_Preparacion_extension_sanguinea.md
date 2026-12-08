@@ -124,14 +124,18 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera microscopio u otros equipos realmente autorizados; si no usas ninguno, «No aplica»] |
-| Reactivos/materiales | [Portaobjetos, extensor, material de transferencia autorizado, muestra aprobada, guantes, antiséptico si procede y material de limpieza] |
+| Instrumental | El instrumental que hemos utilizado es: dos portaobjetos, uno para extender la gota y otro para depositarla, rotulador permanente, lanceta y capilar heparinizado.|
+| Equipos |No aplica ya que en esta práctica no hemos observado la preparación |
+| Reactivos/materiales | Muestra de sangre, guantes, bata, alcohol de 70%, papel absorbente y papel de filtro |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
-
+| Portaobjetos | Punzocortantes |
+| Lanceta | Punzocortantes |
+| Papel absorbente con restos de sangre | Biológicos |
+| Papel de filtro |Asimilable a los urbanos |
+| Guantes |Asimilable a los urbanos |
+| Capilar heparinizado |Infecciosos |
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
