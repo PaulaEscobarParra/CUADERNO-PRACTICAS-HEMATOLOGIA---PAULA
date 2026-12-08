@@ -250,19 +250,20 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué paso del manejo de la muestra o de la centrifugación exigió más cuidado y cómo comprobaste que se hizo correctamente? ¿Qué medidas de bioseguridad específicas aplicaste durante el destaponado de los tubos y el trasvase de líquidos?
 
-   [Respuesta del alumnado]
+El paso que exigió más cuidado fue la transferencia del plasma a un tubo secundario, ya que no podemos arrastrar la capa leucoplaquetaria y los eritrocitos. Para hacer este proceso de manera correcta hay que observar la separación de las fases y usar una pipeta Pasteur aspirando solo el plasma. Durante toda la práctica hemos usado bata y guantes, hemos tenido mucha precaución al manipular los tubos para evitar salpicaduras y formación de aerosoles. El destaponado y el trasvase se hace según el procedimiento de bioseguridad del laboratorio.
+
 
 **2. Interpretación:** ¿Qué fases has distinguido tras la centrifugación y qué representa cada una? Observa detenidamente el color y la claridad del sobrenadante obtenido. ¿Presenta alguna alteración (como tonos rojizos por hemólisis, amarillentos intensos por ictericia o aspecto lechoso por lipemia) en comparación con las fotografías de referencia de un plasma normal?
 
-   [Respuesta del alumnado]
+Tras la centrifugación observamos tres componentes principales: plasma, en la parte superior, leucocitos y plaquetas en la parte intermedia y eritrocitos en el fondo. El plasma normal tiene un color ambarino y en este caso se ha observado un plasma normal por lo que no tiene ninguna alteración. 
 
 **3. Conclusiones:** Localiza en tus observaciones la capa leucoplaquetaria (buffy coat). ¿Por qué su grosor es tan fino en proporción al resto, y qué indicaría desde un punto de vista clínico si en una muestra esa capa fuera inusualmente gruesa? ¿Qué habría ocurrido con las fases observadas si la muestra de sangre se hubiera recogido en un tubo sin anticoagulante (tubo de suero)? Justifica tu respuesta explicando la diferencia fundamental entre plasma y suero.
 
-   [Respuesta del alumnado]
+La capa leucoplaquetaria está entre el plasma y los eritrocitos. Su grosor es pequeño porque los leucocitos y las plaquetas presentan un porcentaje reducido entre los componentes de la sangre. Si la capa fuera gruesa, sería provocado por un aumento de leucocitos o plaquetas y sería un indicativo de enfermedad. Si la muestra se recoge en un tubo sin anticoagulante, se coagula al igual que parte de las proteínas implicadas en la coagulación. Por lo que obtendremos suero en vez de plasma. La principal diferencia es que el plasma contiene factores de coagulación como el fibrinógeno mientras que el suero es el líquido que queda tras la coagulación sin fibrinógeno ni factores de coagulación.
 
 **4. Aprendizaje y transferencia:** ¿Qué técnica hematológica o preanalítica requiere separar plasma de células? Explica y justifica tu respuesta.
 
-   [Respuesta del alumnado]
+Una de esas técnicas es obtener plasma para diferentes pruebas de coagulación como el tiempo de protrombina y el tiempo de tromboplastina parcial activada. Para hacer estas pruebas se recoge la muestra de sangre en un tubo de citrato de sodio que actúa de anticoagulante y después se centrifuga para obtener el plasma. Es importante hacer bien la separación porque las células pueden interferir en los resultados. De manera que obtener un plasma adecuado permite que los resultados sean fiables y se evitar errores.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
