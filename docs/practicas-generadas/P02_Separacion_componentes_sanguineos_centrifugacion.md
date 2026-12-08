@@ -268,14 +268,14 @@ Una de esas técnicas es obtener plasma para diferentes pruebas de coagulación 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P02` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 06/10/2026 |
 | UD / RA / CE | `UD7 / RA07 / CE07.c` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9.3] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Agrupamiento | Pareja: Miriam García Fernández |
+| Modalidad y origen de evidencia | Real autorizada |
+| Materiales, equipo o fuente usados | Muestra de sangre con EDTA, tubo, centrífuga, tubo secundario, pipeta Pasteur, gradilla, bata y guantes. Como referencias técnicas se utilizaron los documentos de la OMS sobre centrifugación y bioseguridad. |
+| Controles | [Apartado 9.1: Comprobación de calidad](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#91-comprobaci%C3%B3n-de-calidad) |
+| Resultado | [Apartado 9.3: Resultado principal]( https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#93-resultado-principal)|
+| Interpretación | [Apartado 12: Interpretación técnica](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
+| Incidencias y acciones | [Apartado 11:Incidencias, errores y medidas correctoras](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
+| Ruta de residuos | El material que estuvo en contacto con sangre se depositó en los contenedores específicos para residuos biosanitarios, mientras que los objetos punzocortantes se eliminaron en el contenedor de punzocortantes. Los materiales que no presentaban contaminación biológica se eliminan como residuos asimilables a urbanos. |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
