@@ -254,7 +254,7 @@ El paso que exigió más cuidado fue la transferencia del plasma a un tubo secun
 
 **2. Interpretación:** ¿Qué fases has distinguido tras la centrifugación y qué representa cada una? Observa detenidamente el color y la claridad del sobrenadante obtenido. ¿Presenta alguna alteración (como tonos rojizos por hemólisis, amarillentos intensos por ictericia o aspecto lechoso por lipemia) en comparación con las fotografías de referencia de un plasma normal?
 
-Tras la centrifugación observamos tres componentes principales: plasma, en la parte superior, leucocitos y plaquetas en la parte intermedia y eritrocitos en el fondo. El plasma normal tiene un color ambarino y en este caso se ha observado un plasma normal por lo que no tiene ninguna alteración. 
+Tras la centrifugación observamos tres componentes principales: plasma, en la parte superior, leucocitos y plaquetas en la parte intermedia y eritrocitos en el fondo. El plasma normal tiene un color rojizo y eso se debe a que se ha producido una hemólisis que puede ser debido a una homogeneización demasiado fuerte.
 
 **3. Conclusiones:** Localiza en tus observaciones la capa leucoplaquetaria (buffy coat). ¿Por qué su grosor es tan fino en proporción al resto, y qué indicaría desde un punto de vista clínico si en una muestra esa capa fuera inusualmente gruesa? ¿Qué habría ocurrido con las fases observadas si la muestra de sangre se hubiera recogido en un tubo sin anticoagulante (tubo de suero)? Justifica tu respuesta explicando la diferencia fundamental entre plasma y suero.
 
