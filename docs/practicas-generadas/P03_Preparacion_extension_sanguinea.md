@@ -216,7 +216,7 @@ La extensión sanguínea permite distribuir una pequeña cantidad de sangre sobr
 
 Valora razonadamente si alcanzaste el objetivo, conectando la calidad observada con el procedimiento y la evidencia registrada. Explica las limitaciones de la fuente y de la modalidad realmente realizada.
 
-
+Mediante esta práctica hemos aprendido a hacer extensiones sanguíneas. Es importante controlar la cantidad de sangre, la inclinación y la velocidad de la extensión para conseguir la preparación adecuada. También se comprobó la homogeneidad, el grosor y la presencia del borde pluma. La principal limitación es que una extensión defectuosa puede dificultar la observación e identificación de las células en el microscopio. En conclusión, es fundamental en hematología para estudiar la morfología de los elementos formes mediante su posterior observación microscópica.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -224,33 +224,33 @@ Responde individualmente y relaciona tus respuestas con las observaciones e imá
 
 **1. Procedimiento:** ¿Qué decisiones sobre la técnica realizada (localización de la gota, volumen de la gota, inclinación del portaobjetos extensor, apoyo y fuerza del portaobjetos extensor, velocidad del movimiento extensor) influyeron más en la calidad del trabajo y cómo lo comprobaste?
 
-   [Respuesta del alumnado]
+Los factores más importantes son la cantidad de sangre depositada, la inclinación del portaobjetos extensor y la velocidad a la que realizamos la extensión. Se comprobó observando el resultado obtenido.
 
 **2. Interpretación:** ¿Por qué es importante realizar una extensión correcta?
 
-   [Respuesta del alumnado]
+Es importante porque permite observar correctamente las células sanguíneas al microscopio y estudiar su morfología. Una extensión que sea demasiado gruesa puede provocar que las células se vean superpuestas y dificulta su identificación.
 
 **3. Conclusiones:** ¿Qué zona es la más importante de toda la extensión y por qué?
 
-   [Respuesta del alumnado]
+ La zona más importante es el medio de la extensión, llamada cuerpo, cerca del borde de pluma. En esta zona los eritrocitos se encuentran distribuidos de manera individual, sin superponerse lo que facilita la observación de su forma, tamaño y características. También se observan los leucocitos y las plaquetas.
 
 **4. Aprendizaje y transferencia:** ¿Qué mejorarías?
 
-   [Respuesta del alumnado]
+Mejoraría la inclinación del extensor y la velocidad del movimiento para conseguir una extensión homogénea. Se realizan varias preparaciones y se comparan para ver cual tiene mejores características.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 15/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.b, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Agrupamiento | Individual  |
+| Modalidad y origen de evidencia | Real autorizada, con sangre procedente del banco de sangre de Mérida |
+| Materiales, equipo o fuente usados | Los materiales usados son: bata, guantes, portaobjetos, papel absorbente, papel de filtro, alcohol al 70%, lanceta y rotulador permanente. |
+| Controles |	Identificación del portaobjetos, comprobación del estado del material, valoración de la cantidad de sangre y revisión de la homogeneidad y el borde de pluma de la extensión.|
+| Resultado | [Apartado 9.1: Registro de observaciones y cálculos](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
+| Interpretación |  [Apartado 12: Interpretación técnica]( https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s)|
+| Incidencias y acciones | [Apartado 11: Incidencias, errores y medidas correctoras](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
+| Ruta de residuos |Los materiales contaminados con sangre se depositan en los contenedores de residuos biológicos. Las lancetas y otros objetos punzocortantes se eliminan en contenedores punzocortantes. Los envoltorios limpios se desechan como residuos asimilables a los urbanos.|
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
