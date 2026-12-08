@@ -136,6 +136,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 | Papel de filtro |Asimilable a los urbanos |
 | Guantes |Asimilable a los urbanos |
 | Capilar heparinizado |Infecciosos |
+
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
@@ -144,9 +145,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Número de extensiones y comparación de longitud, grosor, homogeneidad, estrías, agujeros y borde de pluma; origen y límites] |
+| Cálculos (si procede) | No aplica, ya que la preparación de la extensión es manual y no hay que realizar cálculos matemáticos. |
+| Configuración de equipos (si procede) | No aplica, ya que no hemos utilizado ningún equipo. |
+| Características del producto o resultado final | Se ha obtenido una extensión, con una longitud hasta la mitad del portaobjetos, debemos comprobar que su grosor es el correcto y que se diferencian bien las 3 partes que tiene que tener una extensión sanguínea y que no presente estrías. Además se debe formar el borde de pluma. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
