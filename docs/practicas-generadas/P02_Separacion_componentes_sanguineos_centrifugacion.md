@@ -162,7 +162,8 @@ Una vez hayamos diferenciado estas zonas, separaremos el plasma sanguíneo.
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental. Incluye un esquema rotulado de las fases observadas e indica si la capa leucoplaquetaria se distinguió claramente.
 
-[Escribe aquí el resultado principal.]
+Tras centrifugar la sangre anticoagulada con EDTA, se separaron los componentes sanguíneos en diferentes fases según su densidad. En la parte superior aparece el plasma y contiene agua y algunos solutos. En la zona intermedia se encuentran las plaquetas y los leucocitos y en la parte inferior aparecen los eritrocitos. Cuando se observa la separación de las fases, con una pipeta se pasa a un tubo secundario. La capa leucoplaquetaria se distingue con claridad. (no se puede añadir el esquema rotulado)
+El resultado demuestra que la centrifugación es útil como procedimiento de separación de los componentes sanguíneos.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
