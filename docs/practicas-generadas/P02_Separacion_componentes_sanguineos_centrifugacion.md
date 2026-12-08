@@ -236,13 +236,12 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 Explica qué capas observaste en la muestra real con EDTA y cómo la centrifugación las separó. Relaciona la transferencia con la preservación de la interfaz celular, y distingue plasma de componentes transfusionales preparados mediante procesos validados. Separa observación e inferencia; no atribuyas esterilidad, ausencia de plaquetas ni utilidad clínica a la muestra.
 
-[Escribe aquí tu interpretación técnica.]
-
+La centrifugación permite separar los componentes sanguíneos según sus diferentes densidades. En esta práctica se utilizó sangre total anticoagulada con EDTA, que evita la coagulación al unirse al calcio. Tras la centrifugación se diferenciaron tres fracciones: el plasma, situado en la parte superior; la capa leucoplaquetaria, formada por leucocitos y plaquetas, en la zona intermedia; y los eritrocitos, en el fondo del tubo. Se transfirió el plasma a un tubo secundario mediante una pipeta Pasteur, evitando arrastrar otras capas para prevenir su contaminación. Esta técnica es fundamental en Hematología, ya que permite obtener diferentes componentes sanguíneos necesarios para realizar diferentes determinaciones analíticas.
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si identificaste las fases y realizaste el trasvase previsto; respáldalo con registros y evidencias. Señala las desviaciones del PNT o del protocolo OMS aplicado, la calidad de la separación y por qué el resultado de aula no certifica un componente transfusional.
 
-[Escribe aquí tu conclusión.]
+Se identificaron de manera adecuada las fases tras la centrifugación y se realizó el trasvase de manera correcta. Con la práctica se comprueba que la centrifugación es una técnica fundamental en los laboratorios clínicos, ya que permite preparar la muestra para numerosas pruebas. Además es importante elegir el anticoagulante correcto. Hay que tener en cuanta que el plasma es de finalidad docente y no se puede considerar un componente transfusional válido, para ello se necesitarían otros procedimientos y controles de calidad específicos. En conclusión, se alcanzó el objetivo principal de la práctica; entender el proceso de centrifugación y la importancia de separar los componentes sanguíneos para garantizar la calidad de las muestras utilizadas.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
