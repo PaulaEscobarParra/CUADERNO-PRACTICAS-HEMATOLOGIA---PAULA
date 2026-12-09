@@ -126,12 +126,12 @@ La obtención de sangre y la preparación de la extensión se documentan en [P03
 - **Nombre y apellidos:** Paula Escobar Parra
 - **Fecha real de realización:** 27/10/2026
 - **Grupo:** Grupo 3
-- **Pareja de trabajo, si procede:** 
-- **Rol o tarea principal:** [Describe tu participación]
+- **Pareja de trabajo, si procede:** Trabajo en pareja: Miriam García Fernández y Paula Escobar Parra
+- **Rol o tarea principal:**Realizar la tinción de Giemsa sobre mi propio frotis sanguíneo
 - **Modalidad realmente realizada:** Real autorizada sobre el frotis de P03
 - **Origen de la sangre:** Sangre capilar propia recogida en P03
 - **Anticoagulante:** Heparina
-- **Código no identificativo del frotis P03:** [Completa]
+- **Código no identificativo del frotis P03:** PEP 27-10-2026 Giemsa
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -141,15 +141,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Anota el instrumental previsto en el apartado 4 que utilizaste realmente] |
-| Equipos | [Anota los equipos previstos en el apartado 4 que utilizaste realmente] |
-| Reactivos/materiales | [Anota los reactivos y materiales previstos en el apartado 4 que utilizaste realmente] |
+| Instrumental | Portaobjetos y portaobjetos extensor, material de tinción y pipetas Pasteur |
+| Equipos | Microscopio óptico |
+| Reactivos/materiales | Colorante Giemsa y diluyente que pone en el procedimiento y materiales: bata y guantes y lanceta |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Material desechable contaminado con sangre] | [Biológicos o infecciosos] |
-| [Portaobjetos roto contaminado, si lo hubiera] | [Punzocortantes] |
-| [Envase no contaminado que el centro permita] | [Urbanos o asimilables a los urbanos] |
+| Material desechable contaminado con sangre | Biológicos o infecciosos |
+| Lanceta | Punzocortante |
+| Material no contaminado | Asimilables a los urbanos|
 
 Los restos de Giemsa, metanol y material con reactivo pueden requerir una ruta de residuo químico separada de las tres categorías de la tabla. Comprueba las FDS y las instrucciones del centro; no viertas reactivos al desagüe. Escribe «No aplica» en las filas que no correspondan.
 
@@ -161,9 +161,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe coloración, contraste, fondo, precipitados, artefactos y conservación celular. Remite al origen, anticoagulante y código no identificativo registrados en el apartado 7; anota control e incidencias. No formules diagnósticos.] |
+| Cálculos (si procede) | No aplica, ya que el reactivo Giemsa ya estaba preparado para su uso. |
+| Configuración de equipos (si procede) | Microscopio óptico, con aumento de x4, x10 y x40 para la visualización de las células sanguíneas |
+| Características del producto o resultado final | La coloración de la muestra es la correcta, no hay ni exceso ni falta de colorante |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
