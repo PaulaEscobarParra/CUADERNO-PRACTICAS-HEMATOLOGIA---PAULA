@@ -114,12 +114,11 @@ Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 - **Nombre y apellidos:** Paula Escobar Parra
 - **Fecha real de realización:** [dd/mm/aaaa]
 - **Grupo:** G3
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal:** Práctica completa
+- **Modalidad realmente realizada:** documental
 - **Caso elegido:**  C
-- **Código o descripción del material/dataset:** [Caso ficticio P12; no incluyas datos personales o clínicos]
-
+- **Código o descripción del material/dataset:** Caso ficticio P12
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 8.1 Verificación previa
