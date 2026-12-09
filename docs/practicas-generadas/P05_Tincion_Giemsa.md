@@ -306,15 +306,15 @@ Los residuos contaminados con sangre deben eliminarse como residuos biológicos.
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P05` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 27-10-2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.a, CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Origen de sangre y anticoagulante | [Banco de Sangre de Extremadura/SES, muestra docente EDTA cedida, o sangre capilar propia de P03; código no identificativo, sin datos personales/clínicos] |
+| Agrupamiento | Pareja; Miriam García Fernández |
+| Modalidad y origen de evidencia | Real autorizada |
+| Origen de sangre y anticoagulante |Sangre capilar propia|
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Resultado | [Ir al apartado 9.1] |
+| Interpretación | [Ir al apartado 12] |
+| Incidencias y acciones | [Ir al apartado 11] |
+| Ruta de residuos |Separación de residuos biológicos, punzocortantes y químicos según las normas del centro |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
