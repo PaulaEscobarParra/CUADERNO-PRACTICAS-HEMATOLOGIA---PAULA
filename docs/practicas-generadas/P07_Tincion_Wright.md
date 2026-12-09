@@ -298,8 +298,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 Reconocer la utilidad y los límites de una tinción hematológica y comparar preparaciones con trazabilidad de reactivo y origen. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-La tinción de Wright es una técnica diferencial de tipo Romanowsky utilizada en hematología para facilitar la identificación de los elementos formes de la sangre mediante sus características morfológicas y de coloración. Durante la práctica se realizó una extensión sanguínea a partir de una muestra de sangre capilar propia, que posteriormente se tiño con Wright. Una vez finalizado el procedimiento y secada la preparación, se realizó la observación mediante microscopía óptica.
-Esta técnica permite diferenciar los eritrocitos, leucocitos y plaquetas gracias a la afinidad de sus componentes celulares por los colorantes ácidos y básicos. Los eritrocitos adquieren tonalidades rosadas, mientras que los núcleos de los leucocitos presentan tonalidades azuladas o violetas. Además, las características de los gránulos citoplasmáticos permiten distinguir los diferentes tipos de leucocitos.
+La tinción de Wright es una técnica diferencial de tipo Romanowsky utilizada en hematología para facilitar la identificación de los elementos formes de la sangre mediante sus características morfológicas y de coloración. Durante la práctica se realizó una extensión sanguínea a partir de una muestra de sangre capilar propia, que posteriormente se tiño con Wright. Una vez finalizado el procedimiento y secada la preparación, se observa al microscopio. Esta técnica permite diferenciar los eritrocitos, leucocitos y plaquetas gracias a la afinidad de sus componentes celulares por los colorantes ácidos y básicos. Los eritrocitos adquieren tonalidades rosadas, mientras que los núcleos de los leucocitos presentan tonalidades azuladas o violetas. Además, las características de los gránulos citoplasmáticos permiten distinguir los diferentes tipos de leucocitos.
 La calidad de la preparación depende de factores como la correcta extensión y conservación del frotis, la concentración del colorante, el pH del tampón, los tiempos de tinción y el lavado. Esta técnica es útil para el estudio morfológico de las células sanguíneas y la revisión del frotis periférico. 
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
@@ -338,11 +337,11 @@ Para reducir los riesgos durante la práctica utilizaría bata, guantes y protec
 | Fecha | 01-12-2026 |
 | UD / RA / CE | `UD3 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
 | Agrupamiento | Grupo: Ariadna, Miriam y Paula |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Modalidad y origen de evidencia | Tinción real supervisada de un frotis sanguíneo preparado a partir de sangre capilar propia.| |
+| Materiales, equipo o fuente usados | Sangre capilar, colorante de Wright, tampón, portaobjetos, extensor, puente de tinción, pipetas Pasteur, microscopio óptico y aceite de inmersión. |
+| Controles | Comprobación del estado del reactivo, identificación de la muestra, seguimiento de las indicaciones del fabricante y valoración de la calidad de la tinción  |
+| Resultado | [Apartado 9.1](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P07_Tincion_Wright.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
+| Interpretación | [Apartado 12](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P07_Tincion_Wright.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
+| Incidencias y acciones | [Apartado 11](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P07_Tincion_Wright.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
+| Ruta de residuos | Separación de residuos biológicos, químicos y punzocortantes según las normas del laboratorio |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
