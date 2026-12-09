@@ -260,7 +260,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | - | - | - |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -311,10 +311,10 @@ Los residuos contaminados con sangre deben eliminarse como residuos biológicos.
 | Agrupamiento | Pareja; Miriam García Fernández |
 | Modalidad y origen de evidencia | Real autorizada |
 | Origen de sangre y anticoagulante |Sangre capilar propia|
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
+| Materiales, equipo o fuente usados |Portaobjetos, portaobjetos extensor, material de tinción, pipetas Pasteur, colorante Giemsa y diluyente que pone en el procedimiento y materiales: bata y guantes y lanceta. El equipo que usamos es el microscopio óptico |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Ir al apartado 9.1] |
-| Interpretación | [Ir al apartado 12] |
-| Incidencias y acciones | [Ir al apartado 11] |
+| Resultado | [Ir al apartado 9.1](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
+| Interpretación | [Ir al apartado 12](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
+| Incidencias y acciones | [Ir al apartado 11]( https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
 | Ruta de residuos |Separación de residuos biológicos, punzocortantes y químicos según las normas del centro |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
