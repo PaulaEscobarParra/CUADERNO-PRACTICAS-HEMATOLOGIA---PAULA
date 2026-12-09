@@ -316,4 +316,4 @@ Los residuos contaminados con sangre deben eliminarse como residuos biológicos.
 | Interpretación | [Ir al apartado 12](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Ir al apartado 11]( https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
 | Ruta de residuos |Separación de residuos biológicos, punzocortantes y químicos según las normas del centro |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
