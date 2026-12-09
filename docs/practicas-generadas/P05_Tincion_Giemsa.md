@@ -174,7 +174,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Archivo previsto:** `../assets/P05/P05_01_materiales.jpg`
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
 - **Pie de foto:** [Identifica el reactivo, los recipientes, el microscopio y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05/P05_01_materiales.jpg)
 
@@ -196,8 +196,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Archivo previsto:** `../assets/P05/P05_03_preparacion_Giemsa.jpg`
 - **Texto alternativo:** Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.
 - **Pie de foto:** [Documenta la preparación solo si está autorizada e identifica el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se preparó la solución.]
-
+- **Imagen del alumnado:** 
 ![Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.](../assets/P05/P05_03_preparacion_Giemsa.jpg)
 
 *Figura 3. Preparación extemporánea de Giemsa; indica si se realizó con parámetros autorizados.*
@@ -207,7 +206,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Archivo previsto:** `../assets/P05/P05_04_fijacion_metanol.jpg`
 - **Texto alternativo:** Extensión sanguínea durante la fijación con metanol, si está autorizada.
 - **Pie de foto:** [Indica si la imagen documenta una ejecución real, una demostración o material docente autorizado.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se realizó esta fase.]
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea durante la fijación con metanol, si está autorizada.](../assets/P05/P05_04_fijacion_metanol.jpg)
 
@@ -218,7 +217,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Archivo previsto:** `../assets/P05/P05_05_aplicacion_Giemsa.jpg`
 - **Texto alternativo:** Extensión cubierta con solución de Giemsa durante la tinción autorizada.
 - **Pie de foto:** [Identifica la fase y el origen de la imagen; no incluyas parámetros no confirmados.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se realizó esta fase.]
+- **Imagen del alumnado:** 
 
 ![Extensión cubierta con solución de Giemsa durante la tinción autorizada.](../assets/P05/P05_05_aplicacion_Giemsa.jpg)
 
@@ -229,7 +228,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Archivo previsto:** `../assets/P05/P05_06_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción de Giemsa y el secado.
 - **Pie de foto:** [Describe el aspecto general y la procedencia, sin atribuir hallazgos no observados.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se obtuvo esta preparación.]
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea tras completar la tinción de Giemsa y el secado.](../assets/P05/P05_06_extension_tenida.jpg)
 
@@ -240,7 +239,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Archivo previsto:** `../assets/P05/P05_07_eritrocito_plaquetas.jpg`
 - **Texto alternativo:** Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.
 - **Pie de foto:** [Identifica eritrocitos y plaquetas si son visibles; indica origen/modalidad y aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
+- **Imagen del alumnado:** 
 
 ![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/P05_07_eritrocito_plaquetas.jpg)
 
@@ -251,7 +250,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Archivo previsto:** `../assets/P05/P05_08_leucocitos.jpg`
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
 - **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
+- **Imagen del alumnado:** 
 
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_leucocitos.jpg)
 
@@ -267,13 +266,17 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 Interpreta la calidad y las estructuras visibles en la extensión teñida. Relaciona las observaciones con el producto, el control disponible y el origen/anticoagulante anotados en el apartado 7; considera la posible interferencia de la heparina. Separa observación e inferencia y no formules diagnósticos.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción de Giemsa permite diferenciar las estructuras celulares gracias a la afinidad de los colorantes por los distintos componentes de la célula. La eosina, al ser un colorante ácido, tiñe principalmente estructuras acidófilas, mientras que los colorantes básicos se unen a estructuras basófilas, especialmente a ácidos nucleicos.
+La calidad de la preparación depende tanto de la extensión sanguínea como de las condiciones de tinción. Una extensión demasiado gruesa, una fijación inadecuada o una tinción excesiva pueden dificultar la diferenciación de las células.
+En esta práctica se trabajó con una extensión nueva obtenida a partir de sangre capilar propia. Por tanto, las observaciones deben interpretarse teniendo en cuenta el origen de la muestra y que no consta el uso de anticoagulante.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿La tinción permitió valorar la calidad técnica y las estructuras visibles en la extensión? Justifica la conclusión con el resultado y compáralo con el resultado de la práctica anterior (P04).
 
-[Escribe aquí tu conclusión.]
+La práctica permitió trabajar la preparación de una extensión sanguínea nueva y aplicar la tinción de Giemsa para facilitar la observación microscópica de los elementos formes de la sangre.
+Esta técnica resulta útil en hematología porque permite diferenciar distintas estructuras celulares mediante las características de la tinción. La calidad del resultado depende de una correcta preparación de la extensión y del cumplimiento de las condiciones de tinción.
+Se puede observar las estructuras correctamente aunque algunas de ellas no las he encontrado.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -281,19 +284,22 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué decisión sobre el origen de la sangre, el producto o la tinción crees que influyó más en el resultado? ¿Por qué?
 
-   [Respuesta del alumnado]
+La preparación de una extensión fina y homogénea y el control de las condiciones de tinción son fundamentales para obtener un resultado adecuado. También es importante conocer el origen de la muestra y el anticoagulante utilizado, ya que pueden influir en la conservación y observación de las células.
 
 **2. Interpretación:** ¿Cómo logras diferenciar visualmente al microscopio si una estructura celular ha fijado la eosina (colorante ácido) o los colorantes básicos como el azul de metileno y sus derivados? ¿Por qué fijan ese colorante y no otro de los presentes en la solución?
 
-   [Respuesta del alumnado]
+Las estructuras acidófilas presentan afinidad por la eosina y adquieren tonalidades rosadas o rojizas. Esto se debe a que la eosina es un colorante ácido que se une a componentes celulares con características básicas, como determinadas proteínas.
+Por otro lado, las estructuras basófilas, especialmente las que contienen ácidos nucleicos, presentan afinidad por los colorantes básicos y adquieren tonalidades azuladas o violetas. Esta diferencia de afinidad permite distinguir estructuras celulares durante la observación microscópica.
 
 **3. Conclusiones:** Basándote en la afinidad tintorial observada, ¿qué evidencias respaldan que esta técnica sea la de elección para detectar parásitos intra y extracelulares en sangre periférica?
 
-   [Respuesta del alumnado]
+La tinción de Giemsa permite resaltar estructuras celulares y algunos microorganismos gracias a sus características tintoriales. En determinadas aplicaciones, como el estudio de parásitos sanguíneos, facilita la visualización de estructuras parasitarias y su diferenciación respecto a los elementos formes de la sangre.
+Su utilidad se debe al contraste que proporciona entre los componentes celulares y las estructuras de los microorganismos. No obstante, la identificación requiere una preparación adecuada y personal formado, y no debe basarse únicamente en una observación aislada.
 
 **4. Aprendizaje y transferencia:** ¿Qué medidas de seguridad en el manejo de reactivos como el metanol y el colorante y qué medidas en cuanto a la gestión de residuos se deben tener en cuenta en esta tinción?
 
-   [Respuesta del alumnado]
+Es necesario utilizar bata y guantes y seguir las indicaciones de las fichas de datos de seguridad de los reactivos. El metanol requiere especial precaución porque es tóxico y muy inflamable, por lo que debe manipularse según las medidas de ventilación y protección establecidas por el laboratorio.
+Los residuos contaminados con sangre deben eliminarse como residuos biológicos. Las lancetas y otros objetos punzocortantes deben depositarse en contenedores específicos. Los restos de Giemsa y metanol deben recogerse como residuos químicos, sin mezclarlos con los residuos biológicos ni verterlos al desagüe.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
