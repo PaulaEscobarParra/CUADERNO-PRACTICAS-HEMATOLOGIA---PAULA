@@ -284,9 +284,14 @@ A partir de la preparación observada, indica qué células o estructuras celula
 
 | Célula o estructura | Color observado | Explicación de la afinidad tintorial |
 |---|---|---|
-| [Completa] | [Completa] | [Completa] |
-
-[Continúa la tabla si es necesario.]
+| Eritrocitos | Rosado o salmón | La hemoglobina presenta afinidad por la eosina, adquiriendo una tonalidad rosada.|
+| Núcleo de los leucocitos | Violeta o púrpura | Los ácidos nucleicos presentan afinidad por los colorantes básicos, produciendo una coloración violácea.|
+| Citoplasma de los linfocitos | Azul claro | Presenta afinidad por los colorantes básicos debido a la presencia de componentes ácidos.|
+| Citoplasma de los monocitos | Azul grisáceo | Su coloración se debe a la interacción de los componentes citoplasmáticos con los colorantes.|
+| Gránulos de los neutrófilos | Lila o violáceo | La combinación de eosina y colorantes básicos produce el efecto Romanowsky|
+| Gránulos de los eosinófilos | Anaranjado o rojizo | Presentan afinidad por la eosina, por lo que adquieren una coloración intensa. |
+| Gránulos de los basófilos | Azul oscuro o violeta | Sus gránulos presentan afinidad por los colorantes básicos.|
+| Plaquetas | Violeta claro, con gránulos violáceos | Los gránulos plaquetarios captan los colorantes básicos y permiten diferenciarlos del fondo.|
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -322,11 +327,11 @@ Las medidas mas adecuadas son: utilizar guantes, bata y gafas de protección dur
 | Fecha | 10/11/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
 | Agrupamiento | Grupo: Miriam García y Ariadna Seguro |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Modalidad y origen de evidencia | Real autorizada |
+| Materiales, equipo o fuente usados | Portaobjetos, tubo de ensayo, tubo capilar, micropipeta, puntas, cristalizador, puente de tinción, pipeta Pasteur, microscopio óptico, colorantes May-Grünwald y Giemsa, alcohol y agua destilada. |
+| Controles | Se preparó la dilución de Giemsa en proporción 1:10, utilizando 0,8 ml de Giemsa puro y 7,2 ml de agua destilada. Se respetó la secuencia de tinción y se comprobó el resultado mediante observación microscópica. |
 | Resultado | [Ir al punto 9.1: Registro de observaciones y cálculos](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P06_Tincion_May_Grunwald_Giemsa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Ir al punto 12: Interpretación técnica](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P06_Tincion_May_Grunwald_Giemsa.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Ir al punto 11: Incidencias, errores y medidas correctoras](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P06_Tincion_May_Grunwald_Giemsa.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Ruta de residuos | Las lancetas y tubos capilares se depositaron en el contenedor de punzocortantes. Los materiales contaminados con sangre se gestionaron como residuos biológicos y los restos de colorantes como residuos químicos, siguiendo las indicaciones del centro. |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
