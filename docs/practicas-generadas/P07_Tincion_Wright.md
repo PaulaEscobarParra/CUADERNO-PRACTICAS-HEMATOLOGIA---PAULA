@@ -118,15 +118,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental |  |
-| Equipos |  |
-| Reactivos/materiales |  |
+| Instrumental | Portaobjetos, extensor, lanceta, puente de tinción, batea, pipeta pasteur, frasco lavador |
+| Equipos | Microscopio óptico y temporizador (en este caso usamos el móvil) |
+| Reactivos/materiales | Sangre capilar propia, colorante de Wright, tampón indicado por el fabricante, agua destilada, aceite de inmersión, bata y guantes. |
 
 | Residuo previsto | Tipo |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Material desechable contaminado con sangre | Biológico |
+|Lanceta utilizada | Punzocortante |
+| Restos de colorante y soluciones de lavado | Químico |
 
 Gestiona las soluciones de Wright y los líquidos de lavado como residuo químico según sus FDS y la ruta indicada por el centro; la tabla anterior no sustituye esa instrucción.
 
