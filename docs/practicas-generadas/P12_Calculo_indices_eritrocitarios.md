@@ -214,8 +214,7 @@ La actividad es documental y no requiere fotografías de muestras, equipos ni pr
 
 Clasifica el caso elegido como microcítico, normocítico o macrocítico según el VCM; valora la concentración de Hb con la CHCM y la variación del tamaño con RDW-CV. Indica si Hb/Hct/RBC muestran anemia o eritrocitosis según los intervalos adultos facilitados por el docente o consultados en fuentes médicas rigurosas. Separa datos, cálculos e interpretación; no formules un diagnóstico.
 
-El caso C presenta un volumen corpuscular medio de 90,6 fL, que se encuentra dentro del intervalo de referencia de 80-100 fL, por lo que corresponde a un patrón normocítico. La HCM es de 30,0 pg y la CHCM es de 331,0 g/L, valores que indican que los eritrocitos presentan un contenido y una concentración de hemoglobina dentro de los valores habituales. Por tanto, no se observa hipocromía. El RDW-CV es del 12,7 %, encontrándose dentro del intervalo de referencia didáctico de 11,5-15,7 %, lo que indica una distribución relativamente homogénea del tamaño de los eritrocitos. Sin embargo, la hemoglobina (96 g/L), el hematocrito (29 %) y el recuento eritrocitario (3,20 × 10¹²/L) están disminuidos respecto a los valores habituales de adultos. Estos resultados son compatibles con un patrón de anemia normocítica y normocrómica.
-Entre las posibles causas se encuentran la anemia asociada a enfermedades crónicas, la enfermedad renal o una pérdida sanguínea reciente. Sería necesario realizar pruebas complementarias, como el recuento de reticulocitos, la función renal y los estudios del hierro, para investigar su posible origen.
+[Escribe aquí tu interpretación técnica.]
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
