@@ -112,7 +112,7 @@ Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Paula Escobar Parra
-- **Fecha real de realización:** [dd/mm/aaaa]
+- **Fecha real de realización:** 24-11-2026
 - **Grupo:** G3
 - **Pareja de trabajo, si procede:** Trabajo individual
 - **Rol o tarea principal:** Práctica completa
