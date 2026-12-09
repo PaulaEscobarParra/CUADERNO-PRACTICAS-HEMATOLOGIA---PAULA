@@ -150,7 +150,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_01_materiales.jpg`
 - **Texto alternativo:** Materiales y equipos preparados para la tinción de Wright.
-- **Pie de foto:** [Identifica el colorante, el tampón, los recipientes y el microscopio; indica el origen de la imagen.]
+- **Pie de foto:** Se identifican todos los materiales necesarios para llevar a cabo esta tinción 
 - **Imagen del alumnado:** 
 ![Materiales y equipos preparados para la tinción de Wright.](../assets/P07/P07_01_materiales.jpg)
 
@@ -160,7 +160,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_02_extension_previa.jpg`
 - **Texto alternativo:** Extensión sanguínea seca antes de aplicar la tinción de Wright.
-- **Pie de foto:** [Indica el código no identificativo del frotis, su origen y si la imagen es propia o docente.]
+- **Pie de foto:** Se observa la extensión sanguínea seca.
 - **Imagen del alumnado:** 
 
 ![Extensión sanguínea seca antes de aplicar la tinción de Wright.](../assets/P07/P07_02_extension_previa.jpg)
@@ -171,7 +171,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_03_primera_fase.jpg`
 - **Texto alternativo:** Extensión cubierta con colorante de Wright durante la primera fase indicada por el fabricante.
-- **Pie de foto:** [Indica el momento del procedimiento y el tiempo aplicado según las instrucciones del fabricante.]
+- **Pie de foto:** Se observa el portaobjetos con la primera fase de tinción con Wright
 - **Imagen del alumnado:** 
 
 ![Extensión cubierta con colorante de Wright durante la primera fase indicada por el fabricante.](../assets/P07/P07_03_primera_fase.jpg)
@@ -182,7 +182,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_04_mezcla_colorante_tampon.jpg`
 - **Texto alternativo:** Mezcla de Wright y tampón aplicada sobre la extensión sanguínea.
-- **Pie de foto:** [Indica los volúmenes y el tiempo solo si coinciden con el inserto, la etiqueta o las instrucciones del fabricante.]
+- **Pie de foto:** Se están aplicando en la extensión sanguínea la de mezcla de colorante y tampón.
 - **Imagen del alumnado:** 
 
 ![Mezcla de Wright y tampón aplicada sobre la extensión sanguínea.](../assets/P07/P07_04_mezcla_colorante_tampon.jpg)
@@ -193,7 +193,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_05_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea seca después de completar la tinción de Wright.
-- **Pie de foto:** [Describe el aspecto general y la modalidad/origen; no formules diagnósticos.]
+- **Pie de foto:** No tenemos imágenes de la extensión teñida.
 - **Imagen del alumnado:** 
 
 ![Extensión sanguínea seca después de completar la tinción de Wright.](../assets/P07/P07_05_extension_tenida.jpg)
@@ -204,7 +204,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_06_eritrocito.jpg`
 - **Texto alternativo:** Eritrocito observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Indica si la microfotografía procede de la preparación propia o de material docente autorizado; añade aumento o escala solo si se conocen.]
+- **Pie de foto:** Se observan varios eritrocitos por toda la extensión de color rosado con el objetivo de x40
 - **Imagen del alumnado:** 
 
 ![Eritrocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_06_eritrocito.jpg)
@@ -215,7 +215,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_07_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
+- **Pie de foto:** Se localiza un neutrófilo con el objetivo de x40
 - **Imagen del alumnado:** 
 
 ![Neutrófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_07_neutrofilo.jpg)
@@ -226,7 +226,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_08_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe la morfología y coloración de los gránulos observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
+- **Pie de foto:** No se han encontrado eosinófilos en la extensión
 - **Imagen del alumnado:** 
 
 ![Eosinófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_08_eosinofilo.jpg)
@@ -237,7 +237,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_09_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe la morfología y coloración de los gránulos observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
+- **Pie de foto:** No se han encontrado basófilos en la extensión
 - **Imagen del alumnado:** 
 
 ![Basófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_09_basofilo.jpg)
@@ -248,7 +248,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_10_monocito.jpg`
 - **Texto alternativo:** Monocito observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe la morfología y coloración observadas; indica la procedencia/modalidad y evita inferencias diagnósticas.]
+- **Pie de foto:** Se localiza un monocito con el objetivo de x40.
 - **Imagen del alumnado:** 
 
 ![Monocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_10_monocito.jpg)
@@ -259,7 +259,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_11_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe la morfología y coloración observadas; indica la procedencia/modalidad y evita inferencias diagnósticas.]
+- **Pie de foto:** Se observan linfocitos en la extensión con el objetivo de 40x
 - **Imagen del alumnado:** 
 
 ![Linfocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_11_linfocito.jpg)
@@ -270,7 +270,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_12_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe el aspecto y coloración observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
+- **Pie de foto:** No se observan plaquetas en la extensión
 - **Imagen del alumnado:** 
 
 ![Plaqueta observada en una extensión sanguínea teñida con Wright.](../assets/P07/P07_12_plaqueta.jpg)
@@ -281,7 +281,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_13_gestion_residuos.jpg`
 - **Texto alternativo:** Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.
-- **Pie de foto:** [Documenta la gestión de residuos sin mostrar datos personales ni prácticas inseguras; indica el origen/modalidad.]
+- **Pie de foto:** Se observa la gestión de residuos, depositando los restos de la tinción en el contenedor de químicos.
 - **Imagen del alumnado:** 
 
 ![Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P07/P07_13_gestion_residuos.jpg)
@@ -344,4 +344,4 @@ Para reducir los riesgos durante la práctica utilizaría bata, guantes y protec
 | Interpretación | [Apartado 12](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P07_Tincion_Wright.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Apartado 11](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P07_Tincion_Wright.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | Separación de residuos biológicos, químicos y punzocortantes según las normas del laboratorio |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregada |
