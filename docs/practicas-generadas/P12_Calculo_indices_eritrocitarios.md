@@ -111,13 +111,13 @@ Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
+- **Nombre y apellidos:** Paula Escobar Parra
 - **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
+- **Grupo:** G3
 - **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
 - **Rol o tarea principal:** [Describe tu participación]
 - **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Caso elegido:** [A / B / C / D; solo uno]
+- **Caso elegido:**  C
 - **Código o descripción del material/dataset:** [Caso ficticio P12; no incluyas datos personales o clínicos]
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
@@ -144,7 +144,7 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Completa una tabla de caso; indica el código elegido] |
+| Cálculos (si procede) | No procede realizar cálculos |
 | Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Si empleas calculadora, anótalo como recurso documental. |
 | Características del producto o resultado final | [En el apartado de interpretación, resume la clasificación obtenida y sus límites] |
 
@@ -152,14 +152,14 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |  |  |  | 3,60 × 10¹²/L |
-| Hb |  |  |  | 80 g/L |
-| Hct |  |  |  | 28 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
+| RBC |  Recuento de eritrocitos | Número de glóbulos rojos presentes por litro de sangre | Dato facilitado; no se calcula | 3,60 × 10¹²/L |
+| Hb | Hemoglobina | Concentración de hemoglobina presente en sangre | Dato facilitado; no se calcula | 80 g/L |
+| Hct | Hematocrito | Porcentaje del volumen sanguíneo ocupado por los eritrocitos | Dato facilitado; no se calcula | 28 % |
+| VCM | Volumen corpuscular medio | Indica el volumen medio de los eritrocitos |(Hct × 10) / RBC | 90,6 fL |
+| HCM | Hemoglobina corpuscular media |  |  |  |
+| CHCM | Concentración de hemoglobina corpuscular media |  |  |  |
 | DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 14,8 fL |
-| RDW-CV |  |  |  |  |
+| RDW-CV | Amplitud de distribución eritrocitaria |  |  |  |
 
 ### Caso B
 
@@ -178,14 +178,14 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |  |  |  | 3,20 × 10¹²/L |
-| Hb |  |  |  | 96 g/L |
-| Hct |  |  |  | 29 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
-| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 11,5 fL |
-| RDW-CV |  |  |  |  |
+| RBC | Recuento de eritrocitos | Número de glóbulos rojos presentes por litro de sangre.| Dato facilitado; no se calcula. | 3,20 × 10¹²/L |
+| Hb | Hemoglobina | Concentración de hemoglobina presente en la sangre. | Dato facilitado; no se calcula. | 96 g/L |
+| Hct |  |  | Dato facilitado; no se calcula. | 29 % |
+| VCM | Volumen corpuscular medio | Indica el volumen medio de los eritrocitos. | (Hct × 10) / RBC | 90,6 fL |
+| HCM | Hemoglobina corpuscular media | Indica la cantidad media de hemoglobina que contiene cada eritrocito. | Hb / RBC | 30,0 pg |
+| CHCM | Concentración de hemoglobina corpuscular media | Indica la concentración media de hemoglobina en el volumen de eritrocitos.| (Hb × 100) / Hct | 331,0 g/L |
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |Mide la dispersión de los volúmenes de los eritrocitos respecto a la media.| Dato facilitado; no se calcula. | 11,5 fL |
+| RDW-CV | Amplitud de distribución eritrocitaria | Expresa la variabilidad del tamaño de los eritrocitos en porcentaje. | (DE_VCM / VCM) × 100 |12,7 %|
 
 ### Caso D
 
