@@ -127,13 +127,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Calculadora básica, si se utiliza; de lo contrario, «No aplica»] |
-| Equipos | No aplica; actividad documental sin analizador ni muestra. |
-| Reactivos/materiales | [Tabla del caso elegido, material de escritura y hoja auxiliar, si se utiliza] |
+| Instrumental | Calculadora básica para realizar los cálculos matemáticos. |
+| Equipos | No aplica, ya que es una actividad documental y no se utiliza ningún analizador hematológico.|
+| Reactivos/materiales | Tabla del caso C, material de escritura y hoja para realizar los cálculos.|
 
 | Residuo previsto | Tipo |
 |---|---|
-| Papel usado, si se desecha | [Urbanos o asimilables a los urbanos / No aplica si se conserva] |
+| Papel usado | Residuos asimilables a los urbanos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -143,9 +143,9 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | No procede realizar cálculos |
-| Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Si empleas calculadora, anótalo como recurso documental. |
-| Características del producto o resultado final | [En el apartado de interpretación, resume la clasificación obtenida y sus límites] |
+| Cálculos (si procede) | Se han calculado los índices eritrocitarios VCM, HCM, CHCM y RDW-CV correspondientes al caso C. |
+| Configuración de equipos (si procede) | No aplica, ya que no se ha utilizado ningún analizador. Se ha empleado una calculadora como recurso documental. |
+| Características del producto o resultado final | Se obtiene un patrón normocítico y normocrómico, con valores disminuidos de hemoglobina y hematocrito. |
 
 ### Caso A
 
@@ -179,7 +179,7 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 |---|---|---|---|---|
 | RBC | Recuento de eritrocitos | Número de glóbulos rojos presentes por litro de sangre.| Dato facilitado; no se calcula. | 3,20 × 10¹²/L |
 | Hb | Hemoglobina | Concentración de hemoglobina presente en la sangre. | Dato facilitado; no se calcula. | 96 g/L |
-| Hct |  |  | Dato facilitado; no se calcula. | 29 % |
+| Hct | Hematocrito | Porcentaje del volumen sanguíneo ocupado por los eritrocitos. | Dato facilitado; no se calcula. | 29 % |
 | VCM | Volumen corpuscular medio | Indica el volumen medio de los eritrocitos. | (Hct × 10) / RBC | 90,6 fL |
 | HCM | Hemoglobina corpuscular media | Indica la cantidad media de hemoglobina que contiene cada eritrocito. | Hb / RBC | 30,0 pg |
 | CHCM | Concentración de hemoglobina corpuscular media | Indica la concentración media de hemoglobina en el volumen de eritrocitos.| (Hb × 100) / Hct | 331,0 g/L |
