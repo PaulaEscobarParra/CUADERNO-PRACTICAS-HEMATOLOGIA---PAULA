@@ -293,19 +293,23 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | - | - | - |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Reconocer la utilidad y los límites de una tinción hematológica y comparar preparaciones con trazabilidad de reactivo y origen. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción de Wright es una técnica diferencial de tipo Romanowsky utilizada en hematología para facilitar la identificación de los elementos formes de la sangre mediante sus características morfológicas y de coloración. Durante la práctica se realizó una extensión sanguínea a partir de una muestra de sangre capilar propia, que posteriormente se tiño con Wright. Una vez finalizado el procedimiento y secada la preparación, se realizó la observación mediante microscopía óptica.
+Esta técnica permite diferenciar los eritrocitos, leucocitos y plaquetas gracias a la afinidad de sus componentes celulares por los colorantes ácidos y básicos. Los eritrocitos adquieren tonalidades rosadas, mientras que los núcleos de los leucocitos presentan tonalidades azuladas o violetas. Además, las características de los gránulos citoplasmáticos permiten distinguir los diferentes tipos de leucocitos.
+La calidad de la preparación depende de factores como la correcta extensión y conservación del frotis, la concentración del colorante, el pH del tampón, los tiempos de tinción y el lavado. Esta técnica es útil para el estudio morfológico de las células sanguíneas y la revisión del frotis periférico. 
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+Con la realización de esta práctica se ha podido conocer y aplicar la técnica de tinción de Wright, comprendiendo su fundamento y su utilidad en el laboratorio de hematología.
+La preparación de una extensión sanguínea a partir de sangre capilar propia y su posterior tinción han permitido trabajar las técnicas de preparación de muestras, coloración y observación microscópica. Además, se ha comprobado la importancia de respetar las indicaciones del fabricante, controlar los tiempos y las condiciones de tinción y realizar correctamente el lavado para obtener una preparación de calidad.
+En conclusión, se han trabajado habilidades relacionadas con la preparación de extensiones sanguíneas, la aplicación de técnicas de tinción, la observación microscópica y la identificación morfológica celular, destacando la importancia de la calidad técnica y la bioseguridad en el laboratorio clínico.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -313,28 +317,28 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 
 **1. Procedimiento. Tiempos y dilución:** ¿Qué efecto podría tener sobre la tinción apartarse de los tiempos o de la proporción colorante:tampón indicados por el fabricante? Justifica tu respuesta con el resultado observado.
 
-   [Respuesta del alumnado]
+Apartarse de los tiempos o de la proporción de colorante y tampón indicados por el fabricante puede modificar la intensidad de la tinción. Un tiempo excesivo puede producir una coloración demasiado intensa, mientras que un tiempo insuficiente puede provocar una tinción débil. Una dilución incorrecta también puede dificultar la diferenciación de las estructuras celulares. Por ello, es importante respetar las condiciones establecidas para obtener resultados adecuados.
 
 **2. Interpretación. Precipitado o estructura celular:** Si observas partículas o un fondo teñido, ¿qué criterios de la preparación, el lavado y el colorante revisarías antes de interpretarlos como estructuras celulares?
 
-   [Respuesta del alumnado]
+Ante la presencia de partículas o de un fondo teñido, primero revisaría la calidad del colorante, la limpieza del portaobjetos, el estado del frotis y el procedimiento de lavado. También comprobaría si existen precipitados del reactivo. Es importante no confundir estos restos con estructuras celulares y valorar su aspecto y distribución antes de realizar una interpretación.
 
 **3. Conclusiones. Comparación de tinciones:** ¿Qué diferencia observable encuentras entre Wright y otra tinción hematológica trabajada? ¿Qué limitaciones impiden atribuirla únicamente al colorante?
 
-   [Respuesta del alumnado]
+La tinción de Wright y la de May-Grünwald-Giemsa pertenecen al grupo de tinciones Romanowsky y permiten estudiar la morfología de las células sanguíneas. Ambas utilizan combinaciones de colorantes ácidos y básicos, aunque presentan diferencias en su formulación y procedimiento. Las diferencias observadas también pueden depender del pH, los tiempos de tinción, la calidad del frotis y las condiciones de preparación, por lo que no pueden atribuirse únicamente al colorante
 
 **4. Aprendizaje y transferencia. Bioseguridad y residuos:** ¿Qué medida aplicarías para reducir la exposición a sangre, lancetas y colorantes, y cómo separarías los residuos generados?
 
-   [Respuesta del alumnado]
+Para reducir los riesgos durante la práctica utilizaría bata, guantes y protección ocular cuando corresponda, mantendría el material de trabajo organizado y evitaría el contacto directo con la sangre y los reactivos. Las lancetas se eliminarían en contenedores específicos para punzocortantes, el material contaminado con sangre en residuos biológicos y los restos de colorante y soluciones químicas en los recipientes destinados a residuos químicos, siguiendo las normas del centro
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P07` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 01-12-2026 |
 | UD / RA / CE | `UD3 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
+| Agrupamiento | Grupo: Ariadna, Miriam y Paula |
 | Modalidad y origen de evidencia | [Completa] |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
