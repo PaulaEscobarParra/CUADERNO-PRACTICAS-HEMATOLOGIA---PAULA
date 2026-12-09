@@ -101,14 +101,14 @@ Fuentes consultadas el **01/12/2026**. Antes de la sesión, el docente confirma 
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Tinción real supervisada / demostración / imagen docente; describe]
-- **Origen de la muestra:** [Muestra residual cedida para docencia por el Banco de Sangre de Extremadura / sangre capilar propia / frotis docente]
-- **Código no identificativo y anticoagulante:** [Completa lo que conste, sin copiar datos personales o clínicos]
+- **Nombre y apellidos:** Paula Escobar Parra
+- **Fecha real de realización:** 01-12-2026
+- **Grupo:** G3
+- **Pareja de trabajo, si procede:** Grupo: Ariadna, Miriam y Paula
+- **Rol o tarea principal:** Teñir la muestra
+- **Modalidad realmente realizada:** Tinción real supervisada
+- **Origen de la muestra:**  sangre capilar propia 
+- **Código no identificativo y anticoagulante:** No se asignó código y tampoco se empleó anticoagulante
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
