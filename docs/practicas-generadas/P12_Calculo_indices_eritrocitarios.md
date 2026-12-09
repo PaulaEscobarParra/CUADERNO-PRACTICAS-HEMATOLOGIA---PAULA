@@ -228,19 +228,19 @@ Responde individualmente a partir del caso que elegiste.
 
 **1. Cálculo:** ¿Qué comprobación te ayudó a detectar un posible error de unidades o de sustitución?
 
-   [Respuesta del alumnado]
+ La comprobación clave consiste en verificar la coherencia dimensional (conservando las unidades en cada sustitución: 10¹²/L, g/L, % y fL) y contrastar el producto de RBC × VCM con el Hct facilitado (29 %), teniendo en cuenta el redondeo a una cifra decimal (3,20 × 10¹²/L × 90,6 fL ≈ 289,9, equivalente a ~29,0 % o coherente con el 29 % dado, frente a 90,625 fL sin redondear). Asimismo, comprobar que RDW-CV se expresa en porcentaje a partir de DE_VCM (en fL) y VCM (en fL) evita confundir la desviación estándar con el coeficiente de variación porcentual o tratar DE_VCM como índice calculado
 
 **2. Pruebas complementarias:** ¿Qué dato o prueba diagnóstica adicional tendría más valor para distinguir las causas que propusiste y por qué?
 
-   [Respuesta del alumnado]
+Para orientar y distinguir entre las posibles causas compatibles con un patrón normocítico (VCM de 90,6 fL) y RDW-CV dentro del intervalo didáctico (12,7 %) en un escenario con valores de serie roja disminuidos respecto a rangos adultos habituales, tendría especial valor el recuento de reticulocitos (o índice de producción reticulocitaria) junto con parámetros del metabolismo del hierro (hierro sérico, ferritina, transferrina/IST) y, según orientación clínica, estudios de función renal o marcadores inflamatorios. El recuento de reticulocitos ayuda a diferenciar si existe una respuesta medular regenerativa o una producción eritrocitaria disminuida/inadecuada, mientras que las pruebas bioquímicas y etiológicas permiten precisar las causas subyacentes, que no pueden determinarse con este dato ficticio aislado.
 
 **3. Extensión de sangre periférica:** ¿En tu caso concreto, sería de utilidad realizar una extensión, tinción y observación al microscopio? ¿Por qué?
 
-   [Respuesta del alumnado]
-
+   En este caso concreto, realizar una extensión, tinción y observación microscópica puede aportar información complementaria sobre la morfología eritrocitaria real (forma, grado de anisocitosis o policromasia) que los índices promediados (VCM, HCM, CHCM) y el RDW-CV no describen por sí solos. No obstante, al tratarse de un caso ficticio con VCM normocítico (90,6 fL) y RDW-CV (12,7 %) dentro del rango didáctico establecido, su utilidad es orientativa y complementaria: ayuda a confirmar o matizar hallazgos morfológicos y a valorar la necesidad de otras pruebas, pero nunca sustituye a las pruebas etiológicas ni permite emitir un diagnóstico clínico.
+   
 **4. Parámetros:** ¿Qué dos parámetros de los anteriores consideras más importantes en el estudio de las anemias? ¿Por qué?
 
-   [Respuesta del alumnado]
+En el estudio de las anemias destacan especialmente el VCM y la hemoglobina (Hb) (junto con la valoración integrada del RBC y el Hct según intervalos de referencia adecuados): la Hb es fundamental para cuantificar el grado de descenso de la concentración de hemoglobina y orientar la presencia de anemia frente a los valores de referencia correspondientes, y el VCM es clave para clasificar inicialmente el patrón morfológico de la serie roja (microcítico, normocítico o macrocítico) y acotar las hipótesis a investigar, siempre dentro de los límites de cada analizador y población y sin sustituir al estudio etiológico completo.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
