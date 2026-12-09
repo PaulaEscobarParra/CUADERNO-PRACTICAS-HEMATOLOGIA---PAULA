@@ -248,14 +248,14 @@ En el estudio de las anemias destacan especialmente el VCM y la hemoglobina (Hb)
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P12` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 24-11-2026 |
 | UD / RA / CE | `UD4 / RA03 / CE03.a, CE03.b, CE03.d, CE03.f, CE03.g` |
-| Agrupamiento | Individual; una sola tabla de caso. |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Individual, caso C |
+| Modalidad y origen de evidencia | Actividad documental realizada a partir de los datos ficticios proporcionados en la ficha P12. |
+| Materiales, equipo o fuente usados | Tabla del caso C, calculadora básica y material de escritura. |
+| Controles | Comprobación de las fórmulas, unidades, redondeo a una cifra decimal y coherencia entre RBC, VCM y Hct. |
+| Resultado | [Apartado 9.1](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P12_Calculo_indices_eritrocitarios.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
+| Interpretación | [Apartado 12](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P12_Calculo_indices_eritrocitarios.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
+| Incidencias y acciones | [Apartado 11](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P12_Calculo_indices_eritrocitarios.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
+| Ruta de residuos | Papel usado: Asimilables a los urbanos. |
+| Estado de entrega | Entregado |
