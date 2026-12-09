@@ -173,7 +173,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_01_materiales.jpg`
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
-- **Pie de foto:** [Identifica el reactivo, los recipientes, el microscopio y el origen de la imagen.]
+- **Pie de foto:** Material utilizado para preparar la extensión sanguínea y realizar la tinción Giemsa.
 - **Imagen del alumnado:** 
 
 ![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05/P05_01_materiales.jpg)
@@ -184,9 +184,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_02_extension_previa.jpg`
 - **Texto alternativo:** Extensión sanguínea antes de aplicar la tinción de Giemsa.
-- **Pie de foto:** [Indica el código no identificativo del frotis, su procedencia y si la imagen es propia o docente.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
+- **Pie de foto:** Extensión sanguínea nueva preparada a partir de una sangre capilar propia
+- **Imagen del alumnado:** 
 ![Extensión sanguínea antes de aplicar la tinción de Giemsa.](../assets/P05/P05_02_extension_previa.jpg)
 
 *Figura 2. Extensión sanguínea antes de la tinción; identifica su procedencia y modalidad.*
@@ -195,7 +194,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_03_preparacion_Giemsa.jpg`
 - **Texto alternativo:** Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.
-- **Pie de foto:** [Documenta la preparación solo si está autorizada e identifica el origen de la imagen.]
+- **Pie de foto:** Preparación del colorante Giemsa siguiendo las indicaciones del prodecimiento 
 - **Imagen del alumnado:** 
 ![Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.](../assets/P05/P05_03_preparacion_Giemsa.jpg)
 
@@ -205,7 +204,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_04_fijacion_metanol.jpg`
 - **Texto alternativo:** Extensión sanguínea durante la fijación con metanol, si está autorizada.
-- **Pie de foto:** [Indica si la imagen documenta una ejecución real, una demostración o material docente autorizado.]
+- **Pie de foto:** Fijación de la extensión sanguínea
 - **Imagen del alumnado:** 
 
 ![Extensión sanguínea durante la fijación con metanol, si está autorizada.](../assets/P05/P05_04_fijacion_metanol.jpg)
@@ -216,7 +215,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_05_aplicacion_Giemsa.jpg`
 - **Texto alternativo:** Extensión cubierta con solución de Giemsa durante la tinción autorizada.
-- **Pie de foto:** [Identifica la fase y el origen de la imagen; no incluyas parámetros no confirmados.]
+- **Pie de foto:** Aplicación de la solución Giemsa 
 - **Imagen del alumnado:** 
 
 ![Extensión cubierta con solución de Giemsa durante la tinción autorizada.](../assets/P05/P05_05_aplicacion_Giemsa.jpg)
@@ -227,7 +226,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_06_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción de Giemsa y el secado.
-- **Pie de foto:** [Describe el aspecto general y la procedencia, sin atribuir hallazgos no observados.]
+- **Pie de foto:** Aspecto general de la extensión sanguínea después de realizar la tinción
 - **Imagen del alumnado:** 
 
 ![Extensión sanguínea tras completar la tinción de Giemsa y el secado.](../assets/P05/P05_06_extension_tenida.jpg)
@@ -238,7 +237,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_07_eritrocito_plaquetas.jpg`
 - **Texto alternativo:** Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.
-- **Pie de foto:** [Identifica eritrocitos y plaquetas si son visibles; indica origen/modalidad y aumento o escala solo si se conocen.]
+- **Pie de foto:** Identificación de eritrocitos y plaquetas en la extensión sanguínea, objetivo 40x
 - **Imagen del alumnado:** 
 
 ![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/P05_07_eritrocito_plaquetas.jpg)
@@ -312,7 +311,7 @@ Los residuos contaminados con sangre deben eliminarse como residuos biológicos.
 | Modalidad y origen de evidencia | Real autorizada |
 | Origen de sangre y anticoagulante |Sangre capilar propia|
 | Materiales, equipo o fuente usados |Portaobjetos, portaobjetos extensor, material de tinción, pipetas Pasteur, colorante Giemsa y diluyente que pone en el procedimiento y materiales: bata y guantes y lanceta. El equipo que usamos es el microscopio óptico |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Controles | Se comprobó que la extensión está correctamente teñida y que la coloración es uniforme, sin exceso ni falta de colorante. Se realizó la observación microscópica con los objetivos de 4x, 10x y 40x. |
 | Resultado | [Ir al apartado 9.1](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Ir al apartado 12](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Ir al apartado 11]( https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
