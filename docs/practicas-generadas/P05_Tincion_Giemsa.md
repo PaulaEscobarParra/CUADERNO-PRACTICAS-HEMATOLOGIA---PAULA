@@ -248,7 +248,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/P05_08_leucocitos.jpg`
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
-- **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
+- **Pie de foto:** Se observan entre esta y la foto anterior, neutrófilos, monocitos y linfocitos. No se han detectado eosinófilos y basófilos. Presentan un aumento de 40x.
 - **Imagen del alumnado:** 
 
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_leucocitos.jpg)
