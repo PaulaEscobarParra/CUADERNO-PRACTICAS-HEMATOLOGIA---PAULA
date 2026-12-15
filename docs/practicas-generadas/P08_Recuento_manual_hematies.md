@@ -248,19 +248,21 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué paso previo a la lectura al microscopio (homogeneización de la dilución, colocación del cubreobjetos o carga por capilaridad) resultó más crítico en tu caso y cómo verificaste que se ejecutó correctamente?
 
-   [Respuesta del alumnado]
+El paso más crítico es la preparación y homogeneización de la dilución, ya que una mezcla incorrecta puede provocar una distribución desigual de los hematíes y cambiar el resultado. Para comprobar que se realiza correctamente, es necesario comprobar los volúmenes utilizados, respetar la proporción de dilución y homogeneizar la muestra antes de cargar la cámara. 
 
 **2. Interpretación:** Si hubieras cometido un error al preparar la dilución (por ejemplo, aspirar aire con la micropipeta o confundir el factor de dilución 1:100 con 1:200), ¿cómo habría afectado numéricamente al resultado final en hematíes/µL y hematíes/L?
 
-   [Respuesta del alumnado]
+Un error en la preparación de la dilución provocaría una concentración final incorrecta. Por ejemplo, si se utilizara una dilución 1:100 en lugar de 1:200, pero se aplicara por error el factor 10.000 correspondiente a 1:200, el resultado se duplicaría. En nuestro ejercicio, el resultado correcto es de 4.900.000 hematíes/µL, equivalente a 4,9 × 10¹² hematíes/L. Si se aplicara incorrectamente el factor 10.000 a una dilución 1:100, se obtendrían 9.800.000 hematíes/µL, equivalentes a 9,8 × 10¹² hematíes/L. Esto demuestra la importancia de comprobar siempre la dilución antes de realizar los cálculos.
 
 **3. Conclusiones:** ¿Qué limitaciones inherentes al método de recuento manual en cámara de Neubauer (volumen contado, fatiga visual, error estadístico de distribución u otros) condicionan la precisión de tu conclusión final?
 
-   [Respuesta del alumnado]
+Entre las limitaciones que presenta encontramos: el volumen tan pequeño de muestra que se analiza, la facilidad de cometer errores durante el recuento visual, una mala distribución de los hematíes, los errores al pipetear durante la preparación de la dilución, la fatiga visual del observador cuando se van a contar muchas células. Por eso, es importante seguir un orden y aplicar las mismas reglas de recuento y comparar los resultados de ambos lados de la cámara.
 
 **4. Aprendizaje y transferencia:** Si tuvieras que formar a un compañero que realiza esta práctica por primera vez, ¿qué tres consejos prácticos le darías basándote en los errores o dificultades que has encontrado hoy?
 
-   [Respuesta del alumnado]
+1. Que calcule de manera correcta la dilución y que compruebe que los volúmenes usados son adecuados para evitar errores en la concentración final
+2. Que cargue la cámara de Neubauer con cuidado para evitar que rebose y se produzca una distribución inadecuada de las células.
+3. Realizar el recuento de manera ordenada respetando los límites del cuadro y comprobar los resultados de ambos lados antes de calcular la concentración final.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -269,12 +271,12 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Identificador de práctica | `P08` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD4 / RA03 / CE03.d, CE03.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
+| Agrupamiento | Individual |
 | Modalidad y origen de evidencia | [Completa] |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Resultado | [Apartado 9.1] |
+| Interpretación | [Apartado 12] |
+| Incidencias y acciones | [Apartado 11] |
 | Ruta de residuos | [Completa o «No aplica»] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
