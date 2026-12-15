@@ -156,7 +156,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_01_preparacion.jpg`
 - **Texto alternativo:** Materiales preparados para realizar el recuento manual de hematíes.
-- **Pie de foto:** [Describe los materiales y la muestra codificada; indica procedencia y modalidad, sin fotografiar etiquetas identificativas.]
+- **Pie de foto:** Materiales usados para llevar a cabo el recuento de hematíes.
 - **Imagen del alumnado:**
 
 ![Materiales preparados para realizar el recuento manual de hematíes.](../assets/P08/P08_01_preparacion.jpg)
@@ -165,7 +165,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_02_dilucion.jpg`
 - **Texto alternativo:** Preparación de 0,5 mL de sangre diluida para el recuento de hematíes.
-- **Pie de foto:** [Indica si se preparó dilución 1:200 o 1:100, el diluyente y la modalidad/origen de la muestra; no muestres datos identificativos.]
+- **Pie de foto:** Dilución 1:200, usando como diluyente líquido de Hayem y 7 microlitros de sangre.
 - **Imagen del alumnado:** 
 
 ![Preparación de la dilución de sangre para el recuento de hematíes.](../assets/P08/P08_02_dilucion.jpg)
@@ -174,7 +174,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_03_carga_camara.jpg`
 - **Texto alternativo:** Carga por capilaridad de la cámara Improved Neubauer con la dilución preparada.
-- **Pie de foto:** [Documenta la carga y señala si se observan burbujas, rebose o llenado irregular; indica la modalidad y el origen de la imagen.]
+- **Pie de foto:** Se observa la carga de la cámara con una micropipeta.
 - **Imagen del alumnado:** 
 
 ![Carga por capilaridad de la cámara Improved Neubauer.](../assets/P08/P08_03_carga_camara.jpg)
@@ -183,7 +183,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_04_cuadrante_1.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 1 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 1 y confirma que corresponde al mismo lado de la cámara que las imágenes 5–8; indica modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
+- **Pie de foto:** Se observa cuadrante 1 con aumento de 40x.
 - **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 1 en el lado seleccionado de la cámara.](../assets/P08/P08_04_cuadrante_1.jpg)
@@ -192,7 +192,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_05_cuadrante_2.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 2 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 2, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
+- **Pie de foto:** Se observa el cuadrante 2, con aumento de 40x.
 - **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/P08_05_cuadrante_2.jpg)
@@ -201,7 +201,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_06_cuadrante_3.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 3 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 3, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
+- **Pie de foto:** Se observa el cuadrante 3, con aumento de 40x.
 - **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 3 en el lado seleccionado de la cámara.](../assets/P08/P08_06_cuadrante_3.jpg)
@@ -210,7 +210,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_07_cuadrante_4.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 4 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 4, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
+- **Pie de foto:** Se observa el cuadrante 4, con aumento de 40x.
 - **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../assets/P08/P08_07_cuadrante_4.jpg)
@@ -219,7 +219,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_08_cuadrante_5.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 5 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 5, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
+- **Pie de foto:** Se observa el cuadrante 5, con aumento 40x.
 - **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets/P08/P08_08_cuadrante_5.jpg)
