@@ -113,10 +113,8 @@ El procedimiento específico debe quedar contrastado con el modelo de cámara, e
 - **Fecha real de realización:** 19-11-2026
 - **Grupo:** G3
 - **Pareja de trabajo, si procede:** Trabajo individual
-- **Rol o tarea principal:** [Describe tu participación]
+- **Rol o tarea principal:** Tarea completa
 - **Modalidad realmente realizada:** Real autorizada
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
-
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 8.1 Verificación previa
@@ -125,9 +123,9 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Cámara de Neubauer, cubreobjetos, puntas de pipeta, tubo eppendorf, gradilla y lanceta. |
+| Equipos | Microscopio óptico y micropipeta |
+| Reactivos/materiales | Líquido de Hayem, papel de filtro y papel de filtro |
 
 | Residuo previsto | Tipo |
 |---|---|
