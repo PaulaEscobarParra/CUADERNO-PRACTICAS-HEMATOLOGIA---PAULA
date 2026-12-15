@@ -144,7 +144,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_01_preparacion.jpg`
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
-- **Pie de foto:** [Describe lo que se observa en Tinción de May-Grünwald-Giemsa, el momento, el origen/modalidad y qué conclusión limitada apoya.]
+- **Pie de foto:** Se observa el material usado para realizar la tinción correspondiente
 - **Imagen del alumnado:** 
 
 ![Documenta los materiales y la preparación inicial de la actividad asignada.](../assets/P06/P06_01_preparacion.jpg)
@@ -155,7 +155,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_02_extension_sanguinea.jpg`
 - **Texto alternativo:** Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.
-- **Pie de foto:** [Describe la preparación de la extensión y señala si se distinguen cabeza, cuerpo y cola. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observa la extensión sanguínea en cuña.
 - **Imagen del alumnado:** 
 ![Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.](../assets/P06/P06_02_extension_sanguinea.jpg)
 
@@ -165,7 +165,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_03_adicion_may_grunwald.jpg`
 - **Texto alternativo:** Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.
-- **Pie de foto:** [Documenta la adición del colorante May-Grünwald y el momento de la secuencia. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observa la preparación de la tinción.
 - **Imagen del alumnado:** 
 
 ![Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.](../assets/P06/P06_03_adicion_may_grunwald.jpg)
@@ -176,7 +176,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_04_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea teñida y seca, preparada para su observación microscópica.
-- **Pie de foto:** [Describe el aspecto general de la preparación teñida y si presenta contraste adecuado. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observa la extensión teñida.
 - **Imagen del alumnado:** 
 
 ![Extensión sanguínea teñida y seca, preparada para su observación microscópica.](../assets/P06/P06_04_extension_tenida.jpg)
@@ -187,7 +187,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_05_eritrocitos.jpg`
 - **Texto alternativo:** Eritrocitos observados en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observan los eritrocitos de color rosas con aumento de 40x.
 - **Imagen del alumnado:** 
 
 ![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/P06_05_eritrocitos.jpg)
@@ -198,7 +198,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_06_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración que permiten reconocer el neutrófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observa un neutrófilo, con aumento de 40x de color violeta y núcleo multilobulado.
 - **Imagen del alumnado:** 
 
 ![Neutrófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_06_neutrofilo.jpg)
@@ -209,7 +209,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_07_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del eosinófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** No se han encontrado eosinófilos en la muestra
 - **Imagen del alumnado:** 
 
 ![Eosinófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_07_eosinofilo.jpg)
@@ -220,7 +220,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_08_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** No se han encontrado basófilos en la preparación.
 - **Imagen del alumnado:** 
 
 ![Basófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_08_basofilo.jpg)
@@ -231,7 +231,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_09_monocito.jpg`
 - **Texto alternativo:** Monocito observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observa un monocito con aumento de 40x.
 - **Imagen del alumnado:** 
 
 ![Monocito observado en la extensión sanguínea teñida.](../assets/P06/P06_09_monocito.jpg)
@@ -242,7 +242,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_10_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observan linfocitos con aumento de 40x, con el núcleo más oscuro que el citoplasma de color violeta.
 - **Imagen del alumnado:** 
 
 ![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/P06_10_linfocito.jpg)
@@ -253,7 +253,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_11_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observa plaquetas con aumento 40x de color violeta.
 - **Imagen del alumnado:** 
 ![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/P06_11_plaqueta.jpg)
 
@@ -263,7 +263,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_12_gestion_residuos_colorantes.jpg`
 - **Texto alternativo:** Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.
-- **Pie de foto:** [Documenta la gestión de los residuos de colorantes sin mostrar datos personales ni prácticas inseguras. Indica procedencia/modalidad y la conclusión limitada que apoya.]
+- **Pie de foto:** Se observa la gestión de residuos; tiramos los restos de la tinción en un bote para químicos.
 - **Imagen del alumnado:** 
 
 ![Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P06/P06_12_gestion_residuos_colorantes.jpg)
