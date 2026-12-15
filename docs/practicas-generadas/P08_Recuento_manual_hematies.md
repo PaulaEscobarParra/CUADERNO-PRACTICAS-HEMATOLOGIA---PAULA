@@ -144,9 +144,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Registra por separado los recuentos de los cinco cuadrados y de ambos lados, dilución, fórmula, hematíes/µL, conversión a hematíes/L y comparación según el procedimiento específico] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe la distribución observada, concordancia entre lados, resultado con unidades, origen de la muestra e incidencias o limitaciones] |
+| Cálculos (si procede) |Se realizó un recuento simulado de cinco cuadrados medianos en ambos lados de la cámara. Se obtuvieron 404 hematíes, obteniendo una media de 80,8 hematíes por cuadrante. Aplicando el factor de multiplicación de 10.000, correspondiente a una dilución 1:200, se obtuvo una concentración de 4.040.000 hematíes/µL.|
+| Configuración de equipos (si procede) | Enfoque del microscopio óptico |
+| Características del producto o resultado final | Se obtuvo una concentración de 4,04 × 10⁶ hematíes/µL, equivalente a 4,04 × 10¹² hematíes/L. Se observó cierta variación en el número de hematíes entre los diferentes cuadrantes.|
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -157,7 +157,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Archivo previsto:** `../assets/P08/P08_01_preparacion.jpg`
 - **Texto alternativo:** Materiales preparados para realizar el recuento manual de hematíes.
 - **Pie de foto:** [Describe los materiales y la muestra codificada; indica procedencia y modalidad, sin fotografiar etiquetas identificativas.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:**
 
 ![Materiales preparados para realizar el recuento manual de hematíes.](../assets/P08/P08_01_preparacion.jpg)
 
@@ -166,7 +166,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Archivo previsto:** `../assets/P08/P08_02_dilucion.jpg`
 - **Texto alternativo:** Preparación de 0,5 mL de sangre diluida para el recuento de hematíes.
 - **Pie de foto:** [Indica si se preparó dilución 1:200 o 1:100, el diluyente y la modalidad/origen de la muestra; no muestres datos identificativos.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Preparación de la dilución de sangre para el recuento de hematíes.](../assets/P08/P08_02_dilucion.jpg)
 
@@ -175,7 +175,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Archivo previsto:** `../assets/P08/P08_03_carga_camara.jpg`
 - **Texto alternativo:** Carga por capilaridad de la cámara Improved Neubauer con la dilución preparada.
 - **Pie de foto:** [Documenta la carga y señala si se observan burbujas, rebose o llenado irregular; indica la modalidad y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Carga por capilaridad de la cámara Improved Neubauer.](../assets/P08/P08_03_carga_camara.jpg)
 
@@ -184,7 +184,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Archivo previsto:** `../assets/P08/P08_04_cuadrante_1.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 1 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 1 y confirma que corresponde al mismo lado de la cámara que las imágenes 5–8; indica modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 1 en el lado seleccionado de la cámara.](../assets/P08/P08_04_cuadrante_1.jpg)
 
@@ -193,7 +193,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Archivo previsto:** `../assets/P08/P08_05_cuadrante_2.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 2 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 2, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/P08_05_cuadrante_2.jpg)
 
@@ -202,7 +202,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Archivo previsto:** `../assets/P08/P08_06_cuadrante_3.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 3 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 3, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 3 en el lado seleccionado de la cámara.](../assets/P08/P08_06_cuadrante_3.jpg)
 
@@ -211,7 +211,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Archivo previsto:** `../assets/P08/P08_07_cuadrante_4.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 4 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 4, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../assets/P08/P08_07_cuadrante_4.jpg)
 
@@ -220,7 +220,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Archivo previsto:** `../assets/P08/P08_08_cuadrante_5.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 5 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 5, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets/P08/P08_08_cuadrante_5.jpg)
 
@@ -228,19 +228,19 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | - | - | - |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Aplicar reglas de recuento, volumen, dilución y unidades a la muestra o modalidad asignada, y comprobar la coherencia de los registros. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+En el recuento manual de hematíes se cuentan las células presentes en cinco cuadrados. Los resultados obtenidos fueron 79, 92, 76, 68 y 89 hematíes, respectivamente, con un total de 404 células. La media obtenida fue de 80,8 hematíes por cuadrante. Aplicando el factor de multiplicación de 10.000, correspondiente a una dilución 1:200 y al volumen contado, se obtuvo una concentración de 4,04 × 10⁶ hematíes/µL, equivalente a 4,04 × 10¹² hematíes/L. Se observa cierta variación en el número de células entre los diferentes cuadrados, lo que puede deberse a una distribución no homogénea de los hematíes. El resultado permite practicar el cálculo de la concentración de hematíes.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente si alcanzaste el objetivo y conecta tu conclusión con el recuento, los cálculos y el procedimiento realmente realizados. Explica qué evidencia la sostiene y cuáles fueron sus limitaciones.
 
-[Escribe aquí tu conclusión.]
+Con esta actividad se ha podido entender el fundamento del recuento manual de hematíes y la importancia de utilizar correctamente la cámara Improved Neubauer para determinar la concentración de estas células en una muestra sanguínea. Se ha comprobado que es importante realizar correctamente todos los pasos del procedimiento, especialmente la preparación de la dilución, la homogeneización de la muestra, la carga de la cámara y el recuento sistemático de las células. Se han alcanzado los objetivos de aprendizaje relacionados con la comprensión del procedimiento y la realización de los cálculos. 
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -252,7 +252,7 @@ El paso más crítico es la preparación y homogeneización de la dilución, ya 
 
 **2. Interpretación:** Si hubieras cometido un error al preparar la dilución (por ejemplo, aspirar aire con la micropipeta o confundir el factor de dilución 1:100 con 1:200), ¿cómo habría afectado numéricamente al resultado final en hematíes/µL y hematíes/L?
 
-Un error en la preparación de la dilución provocaría una concentración final incorrecta. Por ejemplo, si se utilizara una dilución 1:100 en lugar de 1:200, pero se aplicara por error el factor 10.000 correspondiente a 1:200, el resultado se duplicaría. En nuestro ejercicio, el resultado correcto es de 4.900.000 hematíes/µL, equivalente a 4,9 × 10¹² hematíes/L. Si se aplicara incorrectamente el factor 10.000 a una dilución 1:100, se obtendrían 9.800.000 hematíes/µL, equivalentes a 9,8 × 10¹² hematíes/L. Esto demuestra la importancia de comprobar siempre la dilución antes de realizar los cálculos.
+Un error en la preparación de la dilución habría provocado una concentración incorrecta de hematíes. Por ejemplo, si se hubiera utilizado una dilución 1:100 en lugar de 1:200, pero se hubiese aplicado igualmente el factor 10.000, el resultado habría sido el doble del valor real. Por tanto, es fundamental comprobar que la dilución preparada coincide con el factor utilizado en los cálculos para evitar resultados erróneos.
 
 **3. Conclusiones:** ¿Qué limitaciones inherentes al método de recuento manual en cámara de Neubauer (volumen contado, fatiga visual, error estadístico de distribución u otros) condicionan la precisión de tu conclusión final?
 
@@ -269,14 +269,14 @@ Entre las limitaciones que presenta encontramos: el volumen tan pequeño de mues
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P08` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 19-11-2026 |
 | UD / RA / CE | `UD4 / RA03 / CE03.d, CE03.g` |
 | Agrupamiento | Individual |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Apartado 9.1] |
-| Interpretación | [Apartado 12] |
-| Incidencias y acciones | [Apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Modalidad y origen de evidencia | Real autorizada |
+| Materiales, equipo o fuente usados | Cámara Improved Neubauer, microscopio óptico, cubreobjetos, micropipeta, punta de pipeta, lanceta, papel de filtro y papel absorbente. |
+| Controles | Comprobación de la dilución 1:200, utilización del factor 10.000, recuento de cinco cuadrados y comparación de los resultados.|
+| Resultado | [Apartado 9.1](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
+| Interpretación | [Apartado 12](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
+| Incidencias y acciones | [Apartado 11](https://github.com/PaulaEscobarParra/CUADERNO-PRACTICAS-HEMATOLOGIA---PAULA/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
+| Ruta de residuos | Los residuos generados se depositarán en infecciosos, asimilables a los urbanos o punzocortantes según su naturaleza y serán tratados como tales. |
+| Estado de entrega | Entregada |
